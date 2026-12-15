@@ -1,0 +1,29 @@
+body {
+    background-image: url("windowframe.svg");
+    background-size: 1280px 1080px;
+    background-repeat: no-repeat;
+    margin: 0;
+    position: relative;
+}
+
+/*draggable elemt*/
+#windowpane {
+  position: absolute;
+  /*position where the svg is put on screen*/
+  left: 414px;
+  top: 380px;
+  width: 464px;
+
+  cursor: grab;
+}
+
+#house iframe{ /*iframe style about page*/
+    position: absolute;
+    /* center the iframe on the page */
+
+    left: 419px;
+    top: 600px;
+    width: 460px;
+    height: auto;
+    border: none;
+}
